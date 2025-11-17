@@ -77,7 +77,7 @@ const productData = {
         detailImage: "imgdetalles/tp elite dh excellence.png",
         brand: "Elite",
         category: "Toallas De Papel En Rollo",
-        fichaTecnica: "https://www.eliteprofessional.com.ar/assets/uploads/images/d4ba7-ficha-tecnica-to-elite-pro-6296.pdf"
+        fichaTecnica: "https://www.abastecedoradelsur.com.ar/webfiles/abastecedoradelsur/productos/4459/archivos/FICHA%20TECNICA.pdf?srsltid=AfmBOorYW2sZI0vAMqUtBdalSp79BCUoykW57_Sd0K2hV9jbVE3sp5Uq"
     },
 
     'elite-Toalla Elite Rollo SH Plus': {

@@ -204,3 +204,79 @@ function moveChatbot() {
 window.addEventListener('resize', moveChatbot);
 moveChatbot();
 
+// CONTROLES PERSONALIZADOS DEL VIDEO HERO
+document.addEventListener("DOMContentLoaded", () => {
+
+    const video = document.querySelector(".hero-video");
+    const playBtn = document.querySelector(".play-btn");
+    const muteBtn = document.querySelector(".mute-btn");
+    const fullscreenBtn = document.querySelector(".fullscreen-btn");
+    const progressBar = document.querySelector(".progress-bar");
+    const timeLabel = document.querySelector(".time");
+
+    // PLAY / PAUSE + reproducir tocando cualquier parte del video
+    function togglePlay() {
+        if (video.paused) {
+            video.play();
+            if (playBtn) playBtn.textContent = "⏸";
+        } else {
+            video.pause();
+            if (playBtn) playBtn.textContent = "▶";
+        }
+    }
+
+    // Botón de play
+    if (playBtn) {
+        playBtn.addEventListener("click", togglePlay);
+    }
+
+    // Tocar cualquier parte del video
+    video.addEventListener("click", togglePlay);
+
+
+    // VOLUMEN
+    if (muteBtn) {
+        muteBtn.addEventListener("click", () => {
+            video.muted = !video.muted;
+            muteBtn.textContent = video.muted ? "🔇" : "🔊";
+        });
+    }
+
+    // ACTUALIZAR BARRA DE PROGRESO
+    video.addEventListener("timeupdate", () => {
+        if (video.duration) {
+            progressBar.value = (video.currentTime / video.duration) * 100;
+
+            const current = Math.floor(video.currentTime);
+            const total = Math.floor(video.duration);
+
+            const format = (sec) => {
+                const m = Math.floor(sec / 60);
+                const s = Math.floor(sec % 60).toString().padStart(2, "0");
+                return `${m}:${s}`;
+            };
+
+            timeLabel.textContent = `${format(current)} / ${format(total)}`;
+        }
+    });
+
+    // CAMBIAR PROGRESO AL ARRASTRAR
+    progressBar.addEventListener("input", () => {
+        if (video.duration) {
+            video.currentTime = (progressBar.value / 100) * video.duration;
+        }
+    });
+
+    // PANTALLA COMPLETA
+    if (fullscreenBtn) {
+        fullscreenBtn.addEventListener("click", () => {
+            if (!document.fullscreenElement) {
+                video.requestFullscreen();
+            } else {
+                document.exitFullscreen();
+            }
+        });
+    }
+});
+
+

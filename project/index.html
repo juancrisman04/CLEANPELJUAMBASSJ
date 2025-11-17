@@ -25,7 +25,6 @@
                 <img src="imgCleanPel/logo_cleanpel_cromatico (4) (3).png" alt="CLEAN PEL Logo">
             </a>
 
-
             <nav class="nav" id="mainNav">
                 <a href="index.html" class="nav-link active">LA EMPRESA</a>
                 <a href="productos.html" class="nav-link">PRODUCTOS</a>
@@ -39,7 +38,7 @@
         </div>
     </header>
 
-    <!-- ====== MENÚ LATERAL (RESPONSIVE) ====== -->
+    <!-- ====== MENÚ HAMBURGUESA ====== -->
     <div class="side-menu" id="side-menu">
         <div class="menu-header">
             <div class="menu-close" id="menu-close">
@@ -79,9 +78,19 @@
             <a href="imgCleanPel/Brochure Clean Pel - 2025.pdf" class="cta-button" target="_blank">Descarga Nuestro Brochure</a>
         </div>
         <div class="hero-image" data-aos="fade-down">
-            <video class="floating-video slide-on-scroll" autoplay loop muted playsinline>
-                <source src="imgCleanPel/videoprincipal.mp4" type="video/mp4">
-            </video>
+            <div class="video-container">
+                <video class="floating-video hero-video" muted playsinline>
+                    <source src="imgCleanPel/videoprincipalHERO.mp4" type="video/mp4">
+                </video>
+
+                <div class="video-controls">
+                    <button class="play-btn">▶</button>
+                    <div class="progress-container"><input type="range" class="progress-bar" value="0"></div>
+                    <span class="time">0:00 / 0:00</span>
+                    <button class="mute-btn">🔊</button>
+                    <button class="fullscreen-btn">⛶</button>
+                </div>
+            </div>
         </div>
     </section>
    
@@ -123,7 +132,7 @@
             Contamos con una estructura sólida y un ambiente de trabajo positivo, lo que nos permite brindar soluciones reales y un servicio de excelencia todos los días.
             </p>
         </div>
-        <div class="hero-image" data-aos="fade-up">
+        <div class="hero-image">
             <img src="imgCleanPel/foto equipo.jpg" 
              alt="Misión CLEAN PEL" class="floating-image">
         </div>
@@ -152,7 +161,6 @@
                         <span class="btn-secondary">VER SERVICIOS</span>
                     </div>
                 </a>
-
             </div>
         </div>
     </section>
@@ -248,7 +256,7 @@
     </footer>
 
     <!-- CHATBOT -->
-    <div class="chatbot">
+    <div class="chatbot" data-aos="fade-down">
         <div class="chatbot-icon" onclick="toggleChat()">
             <img src="imgCleanPel/robot cp.png" alt="Chatbot" class="chatbot-img">
         </div>
@@ -285,6 +293,7 @@
     duration: 1000, // duración de la animación en milisegundos
     once: true      // true = la animación ocurre solo una vez
   });
+
 </script>
 </body>
 </html>

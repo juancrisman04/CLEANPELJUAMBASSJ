@@ -24,7 +24,8 @@
             <a href="index.html" class="logo">
                 <img src="imgCleanPel/logo_cleanpel_cromatico (4) (3).png" alt="CLEAN PEL Logo">
             </a>
-            <nav class="nav">
+
+            <nav class="nav" id="mainNav">
                 <a href="index.html" class="nav-link">LA EMPRESA</a>
                 <a href="productos.html" class="nav-link active">PRODUCTOS</a>
                 <a href="servicios.html" class="nav-link">SERVICIOS</a>
@@ -37,7 +38,7 @@
         </div>
     </header>
 
-    <!-- ====== MENÚ LATERAL (RESPONSIVE) ====== -->
+    <!-- ====== MENÚ HAMBURGUESA ====== -->
     <div class="side-menu" id="side-menu">
         <div class="menu-header">
             <div class="menu-close" id="menu-close">
@@ -66,7 +67,6 @@
 
             <!-- CHATBOT DENTRO DEL MENU -->
             <div id="mobileChatContainer"></div>
-
         </div>
     </div>
 
@@ -79,12 +79,12 @@
         </div>
         <div class="hero-image" data-aos ="fade-down">
             <video class="floating-video" autoplay loop muted playsinline>
-                <source src="imgCleanPel/video secundario.mp4" type="video/mp4">
+                <source src="imgCleanPel/video secundarioHERO.mp4" type="video/mp4">
             </video>
         </div>
     </section>
 
-    <!-- Main Content -->
+    <!-- BARRA BUSCAR -->
     <main class="main-content">
         <div class="container">
             <div class="page-layout" data-aos="fade-up">
@@ -100,7 +100,7 @@
                         </div>
                     </div>
 
-                    <!-- Categorías Desplegables -->
+                    <!-- CATEGORIAS DESPLEGABLES -->
                     <div class="categories" data-aos ="fade-right">
 
                         <!-- ELITE -->
@@ -186,14 +186,14 @@
                     </div>
                 </aside>
 
-                <!-- Products Content -->
+                <!-- PRODUCTOS -->
                 <section class="products-content">
                     <div class="page-title">
                     <h1 id="productsTitle">PRODUCTOS</h1>
                     </div>
                     <div class="products-grid" data-aos ="fade-up" id="productsGrid">
 
-                        <!-- Productos ELITE -->
+                        <!-- ELITE -->
 
                         <!-- PAPEL HIGIENICO -->
                         <div class="product-card" data-brand="elite" data-category="PAPEL HIGIÉNICO ALTO METRAJE" onclick="showProductInfo('elite-Papel Higienico SH Plus')">
@@ -235,6 +235,7 @@
                                 <button class="btn-ver-mas">VER MÁS</button>
                             </div>
                         </div>
+
                         <div class="product-card" data-brand="elite" data-category="PAPEL HIGIÉNICO BAJO METRAJE" onclick="showProductInfo('elite-Papel Higienico Elite Rollo SH Plus')">
                             <div class="product-image">
                                 <img src="img/Papel Higienico Elite Rollo SH Plus.png" alt="Elite Papel Higiénico">
@@ -622,7 +623,7 @@
                         </div>
  
 
-                        <!-- Productos WASSINGTON -->
+                        <!-- WASSINGTON -->
 
                         <!-- CUIDADOS DE PISOS -->                         
                          <div class="product-card" data-brand="wassington" data-category="CUIDADO DE PISOS" onclick="showProductInfo('wassington-Cera Autobrillo Uniwax')">
@@ -1413,11 +1414,9 @@
                             </div>
                         </div>
 
-
-
                         <!-- PRODUCTOS VARIOS -->
 
-                         <!-- Trapos Y Paños -->
+                         <!-- TRAPOS Y PAÑOS -->
 
                         <div class="product-card" data-brand="productos varios" data-category="TRAPOS Y PAÑOS" onclick="showProductInfo('productos varios-Paños Multiuso De Cocina')">
                             <div class="product-image">
@@ -1770,6 +1769,7 @@
                                 <button class="btn-ver-mas" >VER MÁS</button>                       
                             </div>
                         </div>
+
                         <div class="product-card" data-brand="productos varios" data-category="VARIOS" onclick="showProductInfo('productos varios-Esponja De Acero Inoxidable')">
                             <div class="product-image">
                                 <img src="Img4/esponja de acero inoxidable.png" alt="Productos Varios Varios">
@@ -1955,7 +1955,7 @@
         </div>
     </main>
 
-    <!-- Modal de Información del Producto -->
+    <!-- INFORMACION PRODUCTO -->
     <div class="modal" id="productModal">
         <div class="modal-content">
             <span class="close" onclick="closeModal()">&times;</span>
@@ -2009,7 +2009,7 @@
     </footer>
 
     <!-- CHATBOT -->
-    <div class="chatbot">
+    <div class="chatbot" data-aos="fade-down">
         <div class="chatbot-icon" onclick="toggleChat()">
             <img src="imgCleanPel/robot cp.png" alt="Chatbot" class="chatbot-img">
         </div>
